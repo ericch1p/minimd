@@ -1,0 +1,52 @@
+# ===== Node / 前端 =====
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# 日志
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+*.log
+
+# ===== 编辑器 / IDE =====
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ===== 测试 / 覆盖率 =====
+coverage/
+.nyc_output/
+test-results/
+playwright-report/
+playwright/.cache/
+
+# ===== Tauri / Rust =====
+# 构建产物
+src-tauri/target/
+src-tauri/Cargo.lock
+# Tauri 生成的平台资源（保留源文件，忽略生成物）
+src-tauri/gen/
+
+# ===== 环境变量 / 密钥 =====
+.env
+.env.*
+!.env.example
+
+# ===== 操作系统 =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== 其他 =====
+.cache/
+*.tsbuildinfo
